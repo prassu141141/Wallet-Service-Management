@@ -1,0 +1,15 @@
+# build output
+target/
+dist/
+node_modules/
+coverage/
+
+# editors and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# secrets and logs
+.env
+*.log
